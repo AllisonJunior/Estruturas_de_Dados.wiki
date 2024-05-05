@@ -1,12 +1,3 @@
-Welcome to the Estruturas_de_Dados wiki!
+# **Seja bem-vindo a WIKI do repositório Estruturas de Dados**
 
-
-ASDASDA
-
-ASDASDA
-SDA
-SD
-ASD
-A
-SD
-ASD
+No momento essa área não está finalizada, então volte futuramente, que terá sido atualizada.
